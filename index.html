@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="류채연의 포트폴리오">
+    <meta property="og:description" content="케이크처럼 여러 층의 요소가 조화롭게 쌓여 완성되는 것에 영감을 받아 제작">
+    <meta property="og:image" content="https://chaeyeonryu.dothome.co.kr/og-cover.jpg">
+    <meta property="og:url" content="https://chaeyeonryu.dothome.co.kr">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="류채연 포트폴리오">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="./css/main.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="./js/main.js"></script>
+</head>
+<body>
+  <!-- 상단 고정 메뉴 -->
+  <nav class="top-menu">
+    <a href="#home" class="top-menu-item">Home</a>
+    <a href="#about" class="top-menu-item">About Me</a>
+    <a href="#graphic" class="top-menu-item">Graphic Design</a>
+    <a href="#web" class="top-menu-item">Web Design</a>
+    <a href="#contact" class="top-menu-item">Contact</a>
+  </nav>
+
+  <!-- 메인 헤더 -->
+  <header class="header-container" id="home">
+    <!-- 메뉴판 -->
+    <div class="menu-board">
+        <img src="./images/menu.png" alt="Menu Board" class="menu-board-img">
+        <nav class="menu-list">
+            <a href="#about" class="menu-item">About Me</a>
+            <a href="#graphic" class="menu-item">Graphic Design</a>
+            <a href="#web" class="menu-item">Web Design</a>
+            <a href="#contact" class="menu-item">Contact</a>
+        </nav>
+    </div>
+
+    <!-- 중앙 접시와 케이크 -->
+    <div class="plate-container">
+        <img src="./images/plate.png" alt="Heart Plate" class="plate">
+        <img src="./images/cake.svg" alt="Design Cake" class="cake">
+    </div>
+
+    <!-- 상단 PORT 글자들 -->
+    <div class="letter-top">
+        <span class="letter t1">P</span>
+        <span class="letter t2">O</span>
+        <span class="letter t3">R</span>
+        <span class="letter t4">T</span>
+    </div>
+
+    <!-- 하단 FOLIO 글자들 -->
+    <div class="letter-bottom">
+        <span class="letter t5">F</span>
+        <span class="letter t6">O</span>
+        <span class="letter t7">L</span>
+        <span class="letter t8">I</span>
+        <span class="letter t9">O</span>
+    </div>
+  </header>
+
+  <!-- About Me 섹션 -->
+  <section id="about" class="about-section">
+    <div class="about-wrap">
+      <div class="about-left">
+        <h2 class="about-title">About ME</h2>
+
+        <div class="profile-frame">
+          <img src="./images/profile.png" alt="프로필">
+        </div>
+
+        <p class="about-name">류채연 / chayeon Ryu</p>
+        <p class="about-desc">
+          "시각적인 것에 머무르지 않고,<br>
+          사용자의 경험을 설계하는 디자이너가 되겠습니다."
+        </p>
+      </div>
+
+      <div class="about-right">
+        <p class="about-text">
+          시각적 완성도뿐 아니라 사용자가 실제로 느끼고 사용하는 흐름이 중요하다고 생각합니다.<br>
+          기획 의도를 정확히 이해하고, 이를 디자인으로 자연스럽게 풀어내는 것을 목표로 합니다.<br>
+          브랜드와 사용자 모두에게 의미 있는 경험을 만드는 디자이너로 성장하고자 합니다.
+        </p>
+
+        <div class="info">
+          <h3>Profile</h3>
+          <p>류채연 / chayeon Ryu</p>
+          <p>2003.05.05 (만 22세)</p>
+          <p>010-5495-♡♡♡♡</p>
+          <p>dbcodus0305@naver.com</p>
+        </div>
+
+        <div class="info">
+          <h3>Education</h3>
+          <p>2024.03 우송정보대학 일본외식조리학부 졸업</p>
+          <p>2026.02 대전세잔직업전문학교 웹디자인&멀티미디어 콘텐츠 제작5개월 수료</p>
+        </div>
+
+        <div class="info">
+          <h3>Skill</h3>
+          <div class="skill-row">
+            <img src="./images/skill.png">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Graphic Design 섹션 -->
+  <section id="graphic" class="graphic-section">
+    <div class="graphic-wrap">
+      <h2 class="graphic-title">Graphic Design</h2>
+      
+      <div class="graphic-content">
+        <div class="graphic-slider">
+          <div class="slider-content">
+            <button class="slider-arrow slider-prev">
+              <img src="./images/arrow-left.png" alt="Previous">
+            </button>
+            
+            <div class="graphic-view">
+              <img class="slide-image" src="" alt="Graphic Work">
+            </div>
+            
+            <button class="slider-arrow slider-next">
+              <img src="./images/arrow-right.png" alt="Next">
+            </button>
+          </div>
+          
+          <div class="slider-dots"></div>
+          <a href="#" class="detail-link">상세 과정 보기</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Web Design 섹션 -->
+  <section id="web" class="web-section">
+    <div class="web-wrap">
+      <h2 class="web-title">Web Design</h2>
+      
+      <div class="web-content">
+        <!-- 프로젝트 버튼들 -->
+        <div class="project-buttons">
+          <button class="project-btn active" data-project="vuddy">Vuddy</button>
+          <button class="project-btn" data-project="okura">The Okra hotel</button>
+          <button class="project-btn" data-project="canmake">CANMAKE</button>
+        </div>
+
+        <!-- 프로젝트 정보 -->
+        <div class="project-info">  
+          <div class="project-display">
+            <!-- 왼쪽: 모니터 이미지 -->
+            <div class="monitor-view">
+              <img src="./images/monitor-frame.png" alt="Monitor" class="monitor-frame">
+            </div>
+
+            <!-- 오른쪽: 프로젝트 상세 정보 -->
+            <div class="project-details">
+              <div class="detail-section">
+                <h4>Web: ReDesign {Vuddy}</h4>
+                <p class="overview-text">Over View</p>
+                <p class="description">
+                  크리에이터와 팬과의 연결 공간인 버디의 사이트를 리디자인을 진행하였습니다.<br>
+                  오픈 초기 서비스로 웹 환경에서도 모바일 UI가 그대로 노출되어 있었고, 사용성과 가독성 측면에서 개선이 필요한 부분이 확인되었습니다.이에 따라 웹 이용 팬들을 위해 화면 구조를 재정비하고, 웹 접근성과 사용 편의성을 중심으로 리디자인을 진행하였습니다.
+                </p>
+              </div>
+
+              <div class="detail-section">
+                <p><strong>제작기간</strong> 2주</p>
+                <p><strong>Site Page</strong> 메인, 서브1, 서브2, 로그인</p>
+                <p><strong>Program</strong> 
+                  <span class="program-icons">
+                    <img src="./images/program-icon1.png" alt="program">
+                  </span>
+                </p>
+              </div>
+
+              <div class="page-links">
+                <ul>
+                  <li><a href="#" class="page-link process-link">작업 과정</a></li>
+                  <li><a href="./vuddy project/index.html" class="page-link" target="_blank">메인 페이지</a></li>
+                  <li class="has-sub">
+                    <a href="./vuddy project/virtual.html"
+                      class="page-link"
+                      target="_blank">
+                      서브 페이지
+                    </a>
+
+                    <ul class="sub-menu">
+                      <li>
+                        <a href="./vuddy project/virtual.html" target="_blank">
+                          버츄얼
+                        </a>
+                      </li>
+                      <li>
+                        <a href="./vuddy project/creator_page.html" target="_blank">
+                          크리에이터 상점
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li><a href="./vuddy project/mypage.html" class="page-link" target="_blank">로그인 페이지</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Contact 섹션 -->
+  <section id="contact" class="contact-section">
+    <div class="contact-line-circle"></div>
+    <div class="contact-wrap">
+
+      <h2 class="contact-title">Contact</h2>
+
+      <p class="contact-desc">
+        "시각적인 완성도를 넘어,<br>
+        사람에게 닿는 디자인을 함께 고민하고 싶습니다."
+      </p>
+
+      <div class="contact-items">
+        <div class="contact-item">
+          <img src="./images/envelope-solid-full.svg" alt="mail">
+          <span class="copy-email" data-copy="dbcodus030505@naver.com">dbcodus030505@naver.com</span>
+        </div>
+
+        <div class="contact-item">
+          <img src="./images/phone-solid-full.svg" alt="phone">
+          <span>010-5495-♡♡♡♡</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
