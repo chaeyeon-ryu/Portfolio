@@ -1,0 +1,382 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@200..900&display=swap');
+/* reset */
+* {margin: 0; padding: 0;}
+li {list-style: none;}
+a {text-decoration: none; color: inherit;}
+/* basic font */
+body {
+  font-family: "Noto Serif KR", serif;
+  color: #292929;
+}
+
+/* 전체 프레임 */
+#wrap {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  min-width: 1400px;
+  height: 100%;
+  min-height: 700px;
+  background-image: url(../img/bg_morning.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: all 2s;
+}
+
+/* 로고 */
+#wrap h1 {
+  position: fixed;
+  top: 45px;
+  left: 60px;
+  width: 200px;
+  height: 190px;
+  background-image: url(../img/logo_prestige_b.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+#wrap h1 a {
+  display: block;
+  text-indent: -9999px;
+}
+
+/* 주메뉴 */
+#gnb {
+  position: fixed;
+  top: 50px;
+  right: calc((100% - 1400px)/2 + 500px);
+}
+#gnb li {
+  float: left;
+  margin-left: 30px;
+}
+#gnb li a {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.btn-reserve {
+  position: fixed;
+  top: 42px;
+  right: 180px;    
+  padding: 10px 22px;
+  border: 1px solid #DCB374;
+  border-radius: 2px;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+  color: #DCB374;
+  background: #F6F1E8;
+  transition: 0.3s;
+  z-index: 1001;
+}
+
+.btn-reserve:hover {
+  background: #DCB374;
+  color: #2E1D1D;
+}
+
+.highlight-icon {
+    position: relative;
+}
+
+.highlight-icon::after {
+    content: "";
+    position: absolute;
+    top: 30px;
+    right: 180px;
+    width: 10px;
+    height: 10px;
+    border: 2px solid #4EA9FF;
+    border-radius: 50%;
+    animation: guidePulse 1.6s infinite;
+    pointer-events: none;
+}
+
+.highlight-icon1 {
+    position: relative;
+    z-index: 99999px;
+}
+
+.highlight-icon1::after {
+    content: "";
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    width: 10px;
+    height: 10px;
+    border: 2px solid #4EA9FF;
+    border-radius: 50%;
+    animation: guidePulse 1.6s infinite;
+    pointer-events: none;
+}
+
+@keyframes guidePulse {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    70% {
+        transform: scale(1.6);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 0;
+    }
+}
+
+
+/* sns 버튼 */
+#sns {
+  position: fixed;
+  top: 50px;
+  right: 50px;
+}
+#sns li {
+  float: left;
+  margin-left: 20px;
+}
+#sns li a {
+  display: block;
+  font-size: 18px;
+  transition: .5s;
+}
+#sns li a:hover {
+  transform: scale(1.2);
+  color: #111;
+}
+
+/* 텍스트 박스 */
+article {
+  position: absolute;
+  top: 350px;
+  left: 150px;
+  width: 450px;
+}
+article p {
+  font-size: 50px;
+  color: #666;
+}
+article p strong {
+  color: #111;
+}
+article em {
+  font-size: 14px;
+  font-style: normal;
+  color: #333;
+}
+/* 모바일 영역 */
+figure {
+  position: absolute;
+  top: 200px;
+  right: -300px;
+  width: 1226px;
+  height: 809px;
+  background-image: url(../img/phone_morning.png);
+  background-repeat: no-repeat;
+}
+figure p {
+  overflow: hidden;
+  position: absolute;
+  top: 120px;
+  left: 20px;
+  width: 720px;
+  height: 307px;
+  padding-left: 50px;
+  font-size: 60px;
+  font-weight: bold;
+  color: #fff;
+  line-height: 4.6;
+  box-sizing: border-box;
+}
+figure p span {
+  position: relative;
+  z-index: 5;
+}
+/* 테마 버튼 */
+nav {
+  position: fixed;
+  bottom: 70px;
+  left: 6%;
+  width: 88%;
+}
+nav li {
+  float: left;
+  width: 25%;
+}
+nav li a {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 98%;
+  height: 35px;
+  margin: 0 auto;
+  padding-left: 30px;
+  background: #fff;
+  color: #111;
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 3;
+  letter-spacing: 3px;
+  box-sizing: border-box;
+  opacity: 0.6;
+  transform: .5s;
+}
+nav li.on a,
+nav li:hover a {
+  background: #111;
+  color: #ddd;
+  opacity: 0.9;
+}
+/* 배경 반짝이 */
+#wrap>img:nth-of-type(1) {
+  position: absolute;
+  top: 0;
+  left: -1146px;
+  animation: ani1 110s linear infinite;
+  opacity: 0.8;
+}
+#wrap>img:nth-of-type(2) {
+  position: absolute;
+  top: 20px;
+  left: 0;
+  opacity: 0.8;
+  animation: ani2 100s linear infinite;
+}
+/* 모바일 반짝이 */
+figure p img.bo1 {
+  position: absolute;
+  top: 30px;
+  left: -600px;
+  width: 600px;
+  height: auto;
+  animation: ani3 110s linear infinite;
+}
+figure p img.bo2 {
+  position: absolute;
+  top: 20px;
+  left: 0;
+  width: 700px;
+  height: auto;
+  animation: ani4 100s linear infinite;
+}
+/* 반짝이 모션 */
+@keyframes ani1 {
+  0%{left: -1146px;}
+  100%{left: 1950px;}
+}
+@keyframes ani2 {
+  0%{left: 0;}
+  50% {left: 1950px; opacity: 0;}
+  50.001% {left: -1840px; opacity: 0.8;}
+  100%{left: 0;}
+}
+@keyframes ani3 {
+  0% {left: -600px;}
+  100% {left: 540px;}
+}
+@keyframes ani4 {
+  0%{left: 0;}
+  50% {left: 540px; opacity: 0;}
+  50.001% {left: -700px; opacity: 1;}
+  100%{left: 0;}
+}
+
+/*아침 테마*/
+#wrap.morning {background-image:url(../img/bg_morning.jpg);}
+#wrap.morning h1 {background-image:url(../img/logo_prestige_b.svg);}
+#wrap.morning #gnb a {color:#555;}
+#wrap.morning #sns i {color:#555;}
+#wrap.morning figure {background-image:url(../img/phone_morning.png);}
+#wrap.morning article p {color:#666;}
+#wrap.morning article p strong {color:#111;}
+#wrap.morning article em {color:#333;}
+#wrap.morning figure p {color:#ffffff;}
+#wrap.morning>img:nth-of-type(1) {opacity:1;}
+#wrap.morning>img:nth-of-type(2) {opacity:1;} 
+
+/*오후 테마*/
+#wrap.afternoon {background-image:url(../img/bg_afternoon.jpg);}
+#wrap.afternoon h1 {background-image:url(../img/logo_prestige_b.svg);}
+#wrap.afternoon #gnb a {color:#262626;}
+#wrap.afternoon #sns i {color:#262626;}
+#wrap.afternoon figure {background-image:url(../img/phone_afternoon.png);}
+#wrap.afternoon article p {color:#dcb374;}
+#wrap.afternoon article p strong {color:#111;}
+#wrap.afternoon article em {color:#000000;}
+#wrap.afternoon figure p {color:#333;}
+#wrap.afternoon>img:nth-of-type(1) {opacity:1;}
+#wrap.afternoon>img:nth-of-type(2) {opacity:1;} 
+
+/*저녁 테마*/
+#wrap.evening {background-image:url(../img/bg_evening.jpg);}
+#wrap.evening h1 {background-image:url(../img/logo_prestige_w.svg);}
+#wrap.evening #gnb a {color:#fff;}
+#wrap.evening #sns i {color:#fff;}
+#wrap.evening figure {background-image:url(../img/phone_evening.png);}
+#wrap.evening article p {color:#616161;}
+#wrap.evening article p strong {color:#dcb374;}
+#wrap.evening article em {color:#ffffff;}
+#wrap.evening figure p {color:#968f8f;}
+#wrap.evening>img:nth-of-type(1) {opacity:0.6;}
+#wrap.evening>img:nth-of-type(2) {opacity:0.6;} 
+
+/*밤 테마*/
+#wrap.night {background-image:url(../img/bg_night.jpg);}
+#wrap.night h1 {background-image:url(../img/logo_prestige_w.svg);}
+#wrap.night #gnb a {color:#fff;}
+#wrap.night #sns i {color:#fff;}
+#wrap.night figure {background-image:url(../img/phone_night.png);}
+#wrap.night article p {color:#bbb;}
+#wrap.night article p strong {color:#dcb374;}
+#wrap.night article em {color:#ffffff;}
+#wrap.night figure p { color:#fff;}
+#wrap.night>img:nth-of-type(1) {opacity:0.1;}
+#wrap.night>img:nth-of-type(2) {opacity:0.1;}
+#wrap.night figure p img.cl1 {opacity:0.4;}
+#wrap.night figure p img.cl2 {opacity:0.4;}
+
+
+/* 모바일 접속 안내 */
+#mobile-alert {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #111;
+  z-index: 999999;
+}
+
+#mobile-alert .mobile-alert-box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff;
+  line-height: 1.8;
+}
+
+#mobile-alert .title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+#mobile-alert .desc {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* 모바일에서만 표시 */
+@media (max-width: 1024px) {
+  #mobile-alert {
+    display: block;
+  }
+  body {
+    overflow: hidden;
+  }
+}

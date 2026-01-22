@@ -1,0 +1,153 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@200..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+li {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+body {
+  position: relative;
+  font-family: "Noto Serif KR", serif;
+  color: #ffffff;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url(../img/login.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  filter: blur(8px);             /* 블러 강도 */
+  transform: scale(1.05);        /* 블러 가장자리 잘림 방지 */
+  z-index: -1;
+}
+
+
+.login-wrapper {
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+.logo {
+    width: 180px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+
+.subtitle {
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 40px;
+    white-space: nowrap;
+}
+
+.login-form input,
+.pw-box input {
+    width: 100%;
+    max-width: 430px;
+    height: 50px;
+    margin: 5px auto;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    padding: 0 15px;
+    font-size: 16px;
+    display: block;
+}
+
+.pw-box {
+    position: relative;
+    max-width: 470px;
+    margin: 0 auto;
+}
+
+.toggle-pw {
+    position: absolute;
+    width: 22px;
+    right: 25px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    user-select: none;
+}
+
+.social-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.social-btn a img {
+    width: 400px;
+    height: auto;
+}
+
+.mobile-bottom-nav {
+    display: none;
+}
+
+/* 모바일 접속 안내 */
+#mobile-alert {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #111;
+  z-index: 999999;
+}
+
+#mobile-alert .mobile-alert-box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff;
+  line-height: 1.8;
+}
+
+#mobile-alert .title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+#mobile-alert .desc {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* 모바일에서만 표시 */
+@media (max-width: 1024px) {
+  #mobile-alert {
+    display: block;
+  }
+  body {
+    overflow: hidden;
+  }
+}

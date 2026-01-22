@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>시간변화에 따른 웹디자인</title>
+  <link rel="stylesheet" href="./css/all.min.css">
+  <link rel="stylesheet" href="./css/parlor.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.3/jquery.easing.js"></script>
+  <script src="./js/parlor.js"></script>
+</head>
+<body>
+  <!-- 전체 프레임 -->
+   <div id="wrap">
+    <header>
+      <!-- 로고 -->
+       <h1><a href="index.html">The Okura Tokyo</a></h1>
+       <!-- 주메뉴 -->
+        <ul id="gnb">
+          <li><a href="#">객실</a></li>
+          <li><a href="#">식사</a></li>
+          <li><a href="#">주요시설</a></li>
+          <li><a href="#">라운지</a></li>
+          <li><a href="#">회의장 및 행사장</a></li>
+          <li><a href="#">위치</a></li>
+          <li><a href="#">소식</a></li>
+          <li><a href="#">공지사항</a></li>
+          <li><a href="#">특별 포로모션</a></li>
+          <li><a href="#">호텔 소개</a></li>
+        </ul>
+        <a href="#" class="btn-reserve">온라인 예약</a>
+        <a href="#" class="btn-reserve2">예약 조회</a>
+    </header>
+    <div id="container">
+      <ul class="tower-menu">
+        <li><a href="#prestige" class="tower-link on">오쿠라 프레스티지</a></li>
+        <li><a href="#heritage" class="tower-link">오쿠라 헤리티지(클릭!)</a></li>
+      </ul>
+
+      <div id="prestige" class="tower-page active">
+        <div class="hero">
+          <img src="./img/parlormain.png" alt="The Okura Prestige">
+          <div class="hero-text">
+            <p class="en">The Okura Prestige</p>
+            <p class="ko">프레스티지타워</p>
+            <p class="desc">
+              선구적인 디자인과 일본 특유의 세련미 속에서 만나는,<br>
+              공간마다 펼쳐지는 특별한 전망
+            </p>
+          </div>
+        </div>
+        <div class="emotion">
+          <p>
+            마음을 천천히 풀어주는 객실, 고층 오쿠라 프레스티지 타워.<br>
+            쾌적함을 고려한 넓은 실내 공간이 일상에서 벗어난 여유를 선사합니다.
+          </p>
+        </div>
+        <div class="box-wrap">
+          <div class="info-box">
+            <div class="text">
+              <h3>프레스티지룸</h3>
+              <p>현대적인 럭셔리 공간에서 머무는 시간마다 여유로운 전망을 만끽해 보시기 바랍니다.</p>
+              <p class="more"><a href="#">→ 자세히 보기</a></p>
+              <a href="#" class="reserve-btn">예약하기</a>
+            </div>
+            <div class="img">
+              <img src="./img/room1.png" alt="프레스티지룸">
+            </div>
+          </div>
+  
+          <div class="info-box">
+            <div class="text">
+              <h3>클럽룸</h3>
+              <p>클럽 라운지 특전과 함께, 오래도록 기억에 남을 시간을 만나보시기 바랍니다.</p>
+              <p class="more"><a href="#">→ 자세히 보기</a></p>
+              <a href="#" class="reserve-btn">예약하기</a>
+            </div>
+            <div class="img">
+              <img src="./img/room2.png" alt="클럽룸">
+            </div>
+          </div>
+  
+          <div class="info-box">
+            <div class="text">
+              <h3>프레스티지 타워 스위트룸</h3>
+              <p>
+                광대한 실내 공간, 장인의 섬세한 디테일,<br>
+                그리고 여유로운 전망이 완성하는 프레스티지 타워 스위트 룸
+              </p>
+              <p class="more"><a href="#">→ 자세히 보기</a></p>
+              <a href="#" class="reserve-btn">예약하기</a>
+            </div>
+            <div class="img">
+              <img src="./img/room3.png" alt="프레스티지 타워 스위트룸">
+            </div>
+          </div>
+  
+          <div class="info-box">
+            <div class="text">
+              <h3>임페리얼 스위트룸</h3>
+              <p>
+                오쿠라가 자랑하는 최상급 스위트로,<br>
+                도내 최대급 규모의 넓이를 갖춘 2층 구조의 메조네트 타입입니다.
+              </p>
+              <p class="more"><a href="#">→ 자세히 보기</a></p>
+              <a href="#" class="reserve-btn">예약하기</a>
+            </div>
+            <div class="img">
+              <img src="./img/room4.png" alt="임페리얼 스위트룸">
+            </div>
+          </div>
+        </div>
+  
+        <section class="facility">
+          <h1>프레스티지 객실</h1>
+          <h2>설비·서비스</h2>
+  
+          <ul class="facility-list">
+            <li>
+              <img src="./img/fac1.png" alt="어메니티">
+              <h3>어메니티</h3>
+              <p>유기농 스파 브랜드 브랜드「BAMFORD」, 일본 코스메틱 브랜드「THREE」스킨케어 제품을 비롯하여, 엄선된 다양한 어메니티를 각 객실에 준비해 두었습니다.</p>
+            </li>
+            <li>
+              <img src="./img/fac2.png" alt="턴다운 서비스">
+              <h3>턴다운 서비스</h3>
+              <p>편안한 휴식을 준비하실 수 있도록 침구 정돈과 조명 조절 등 세심한 배려로 모시는 턴다운 서비스를 제공하고 있습니다.</p>
+            </li>
+            <li>
+              <img src="./img/fac3.png" alt="컨시어지">
+              <h3>컨시어지</h3>
+              <p>도쿄 내 극장 예약부터 현지 교통편 및 관광 안내까지, 머무시는 동안 궁금하신 점이 있으시면 언제든지 컨시어지에게 편히 문의해 주시기 바랍니다.</p>
+            </li>
+            <li>
+              <img src="./img/fac4.png" alt="오쿠라 살롱"> 
+              <h3>오쿠라 살롱</h3>
+              <p>오쿠라 스퀘어와 오쿠라 집고칸(大倉集古館)을 내려다보는 아름다운 전망이 한 폭의 그림처럼 펼쳐지는 휴식 공간입니다. 개별실 및 세미 프라이빗 회의실 총 6실을 갖추고 있어, 업무나 회의 등 다양한 용도로 이용하실 수 있습니다.</p>
+            </li>
+          </ul>
+  
+          <div class="service-icons">
+            <div><i class="fa-regular fa-newspaper"></i><p>신문</p></div>
+            <div><i class="fa-solid fa-shirt"></i><p>세탁 (유료)</p></div>
+            <div><i class="fa-solid fa-square-parking"></i><p>무료 주차</p></div>
+          </div>
+        </section>
+        <section class="amenity-detail">
+          <h2>어메니티</h2>
+  
+          <div class="amenity-box">
+            <div class="amenity-col">
+              <p><strong>인터넷</strong> 무료 인터넷 접속 (LAN 포트 / Wi-Fi)</p>
+              <p><strong>TV</strong> 대형 LCD TV (4K, 49~55인치 / 침실)</p>
+              <p><strong>미디어</strong> 미러링 / 미디어 허브 / 블루레이 플레이어 (15인치 / 욕실)</p>
+              <p><strong>방송</strong> 위성 방송 / CS·BS / 주문형 비디오</p>
+              <p><strong>미니바</strong> 냉장고 / 전기포트 / 티 세트 / 커피 머신 / 생수</p>
+            </div>
+  
+            <div class="amenity-col">
+              <p><strong>어메니티</strong> 샴푸 / 컨디셔너 / 바디워시 / 바디로션</p>
+              <p><strong>스킨케어</strong> THREE 브랜드 (메이크업 리무버 / 세안 / 화장수 / 유액)</p>
+              <p><strong>욕실</strong> 레인 샤워 / 욕조 / 목욕 가운 / 파자마 / 드라이어 / 체중계</p>
+              <p><strong>기타</strong> 비데 화장실 / 워크인 클로젯 / 금고 / 공기청정 기능 / 블루투스 스피커</p>
+            </div>
+          </div>
+          <a href="#" class="amenity-link">→ 전체 서비스 및 어메니티 보기</a>
+        </section>
+      </div>
+      <div id="heritage" class="tower-page" style="display:none">
+        <div class="hero">
+          <img src="./img/heritage_main.jpg" alt="The Okura Heritage">
+          <div class="hero-text">
+            <p class="en">The Okura Heritage</p>
+            <p class="ko">오쿠라 헤르티지</p>
+            <p class="desc">
+              오쿠라가 도심 속에 선사하는 프라이빗 별장,<br>
+              도심 한복판에서 누리는 여유로운 휴식
+            </p>
+          </div>
+        </div>
+        <div class="emotion">
+          <p>
+            오쿠라의 일본적 전통을 계승한 특별한 객실, 일본 미와 모던함의 조화가 만들어낸 헤리티지 브랜드.<br>
+              정제된 품격과 고요함이 머무는 공간, 여기에서 경험하세요.
+          </p>
+        </div>
+        <div class="box-wrap">
+          <div class="info-box">
+            <div class="text">
+              <h3>헤리티지룸</h3>
+              <p>현대적 럭셔리와 일본 전통의 조화. 스팀 사우나와 제트 배스를 즐기며 ‘와(和)’의 정수를 느낄 수 있는 헤리티지 룸에서의 체류</p>
+              <p class="more"><a href="#">→ 자세히 보기</a></p>
+              <a href="#" class="reserve-btn">예약하기</a>
+            </div>
+            <div class="img">
+              <img src="./img/room5.png" alt="헤리티지룸">
+            </div>
+          </div>
+  
+          <div class="info-box">
+            <div class="text">
+              <h3>헤리티지윙 스위트룸</h3>
+              <p>별한 아트와 편안한 사우나를 즐기며, 100㎡가 넘는 넓은 객실에서 여유로운 휴식을 경험하세요.</p>
+              <p class="more"><a href="#">→ 자세히 보기</a></p>
+              <a href="#" class="reserve-btn">예약하기</a>
+            </div>
+            <div class="img">
+              <img src="./img/room6.png" alt="헤리티지윙 스위트룸">
+            </div>
+          </div>
+  
+          <div class="info-box">
+            <div class="text">
+              <h3>프레지덴셜 스위트룸</h3>
+              <p>
+                프라이빗 가든과 여유로운 욕조, 디테일 하나하나에 정성을 담은 헤리티지 윙 최상급 스위트,
+                프레지덴셜 스위트에서 품격 있는 시간을 경험하세요.
+              </p>
+              <p class="more"><a href="#">→ 자세히 보기</a></p>
+              <a href="#" class="reserve-btn">예약하기</a>
+            </div>
+            <div class="img">
+              <img src="./img/room7.png" alt="프레지덴셜 스위트룸">
+            </div>
+          </div>
+        </div>
+  
+        <section class="facility">
+          <h1>헤르티지 객실</h1>
+          <h2>설비·서비스</h2>
+          <!-- 카드 리스트 -->
+          <ul class="facility-list">
+            <li>
+              <img src="./img/fac1.png" alt="어메니티">
+              <h3>어메니티</h3>
+              <p>유기농 스파 브랜드 브랜드「BAMFORD」, 일본 코스메틱 브랜드「THREE」스킨케어 제품을 비롯하여, 엄선된 다양한 어메니티를 각 객실에 준비해 두었습니다.</p>
+            </li>
+            <li>
+              <img src="./img/fac5.png" alt="웰컴 드링크">
+              <h3>웰컴 드링크</h3>
+              <p>체크인 시 제공되는 웰컴 드링크와 함께 편안한 객실 환경을 즐기실 수 있습니다.</p>
+            </li>
+            <li>
+              <img src="./img/fac2.png" alt="턴다운 서비스">
+              <h3>턴다운 서비스</h3>
+              <p>저녁 시간에 침구 정리와 조명 조절 등으로 편안한 휴식을 준비합니다.</p>
+            </li>
+            <li>
+              <img src="./img/fac3.png" alt="컨시어지">
+              <h3>컨시어지</h3>
+              <p>현지 관광, 교통 안내 등 궁금하신 사항을 언제든 컨시어지에게 문의하실 수 있습니다.</p>
+            </li>
+            <li>
+              <img src="./img/fac6.png" alt="아침신문">
+              <h3>아침신문 1부(무료 제공)</h3>
+              <p>회의 전 뉴스를 살펴보거나, 여유로운 아침에 네스프레소 커피와 함께 신문을 천천히 즐기실 수 있습니다. 원하시는 신문이 있으시면 프런트 데스크로 말씀해 주시기 바랍니다.</p>
+            </li>
+            <li>
+              <img src="./img/fac7.png" alt="세탁 서비스">
+              <h3>세탁 서비스</h3>
+              <p>의류 다림질, 세탁, 드라이클리닝(추가 요금)을 통해 옷장을 새롭게 관리하실 수 있습니다.헤리티지 윙에서는 객실 내 서비스 박스를 이용해 주시기 바랍니다.</p>
+            </li>
+            <li>
+              <img src="./img/fac8.png" alt="발레파킹">
+              <h3>발레 파킹 서비스</h3>
+              <p>헤리티지 윙에 숙박하시는 고객께서는 편리하게 발레 파킹 서비스를 이용하실 수 있습니다.</p>
+            </li>
+            <li>
+              <img src="./img/fac9.png" alt="오쿠라 살롱">
+              <h3>오쿠라 살롱</h3>
+              <p>눈 아래 오쿠라 스퀘어와 오쿠라 수고관이 펼쳐진, 그림처럼 아름다운 경관을 감상할 수 있는 여유로운 공간입니다. 개인실과 세미 프라이빗 회의실(6개)을 마련하고 있어, 업무나 회의 등 다양한 용도로 이용하실 수 있습니다.</p>
+            </li>       
+          </ul>
+          <div class="service-icons">
+            <div><i class="fa-solid fa-bath"></i><p>스팀 사우나</p></div>
+            <div><i class="fa-solid fa-hot-tub-person"></i><p>마사지 욕조</p></div>
+            <div><i class="fa-solid fa-square-parking"></i><p>무료 주차</p></div>
+            <div><i class="fa-solid fa-sink"></i><p>더블 세면대</p></div>
+            <div><i class="fa-solid fa-temperature-arrow-up"></i><p>욕실 바닥 난방 완비</p></div>
+          </div>
+        </section>
+        <section class="amenity-detail">
+          <h2>어메니티</h2>
+          <div class="amenity-box">
+            <div class="amenity-col">
+              <p><strong>인터넷</strong> 무료 인터넷 접속 (LAN 포트 / Wi-Fi)</p>
+              <p><strong>TV</strong> 대형 LCD TV (4K, 49~55인치 / 침실)</p>
+              <p><strong>미디어</strong> 미러링 / 미디어 허브 / 블루레이 플레이어 (욕실용 15인치)</p>
+              <p><strong>방송</strong> 위성 방송 / CS·BS / 주문형 비디오</p>
+              <p><strong>미니바</strong> 냉장고 / 전기포트 / 티 세트 / 커피 머신 / 생수</p>
+            </div>
+            <div class="amenity-col">
+              <p><strong>어메니티</strong> 샴푸 / 컨디셔너 / 바디워시 / 바디로션</p>
+              <p><strong>스킨케어</strong> THREE 브랜드 (메이크업 리무버 / 세안 / 화장수 / 유액)</p>
+              <p><strong>욕실</strong> 레인 샤워 / 욕조 / 목욕 가운 / 파자마 / 드라이어 / 체중계</p>
+              <p><strong>기타</strong> 비데 화장실 / 워크인 클로젯 / 금고 / 공기청정 기능 / 블루투스 스피커</p>
+            </div>
+          </div>
+          <a href="#" class="amenity-link">→ 전체 서비스 및 어메니티 보기</a>
+        </section>
+      </div>
+    </div>
+    <footer id="footer">
+      <div class="footer-inner">
+        <div class="footer-col logo-col">
+          <img src="./img//logo_prestige_b.svg" alt="The Okura Tokyo">
+          <p class="addr">
+            오쿠라 도쿄<br>
+            〒105-0001 도쿄도 미나토구 도라노몬 2-10-4<br>
+            전화번호: (03) 3582-0111
+          </p>
+          <div class="footer-sns">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>오쿠라 소식</h4>
+          <ul>
+            <li><a href="#">기업 이념</a></li>
+            <li><a href="#">사이트맵</a></li>
+            <li><a href="#">숙박 약관</a></li>
+            <li><a href="#">주차장 이용 규정</a></li>
+            <li><a href="#">고객 하라스먼트 정책</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>고객 안내</h4>
+          <ul>
+            <li><a href="#">회사 개요</a></li>
+            <li><a href="#">쿠키 설정</a></li>
+            <li><a href="#">특정상거래법 표기</a></li>
+            <li><a href="#">개인정보처리방침</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>프레스룸</h4>
+          <ul>
+            <li><a href="#">채용 정보</a></li>
+            <li><a href="#">기업의 사회적 책임</a></li>
+            <li><a href="#">이용 약관</a></li>
+            <li><a href="#">호텔 이용 매너 및 규칙</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        Copyright © Hotel Okura Tokyo Co., Ltd. All rights reserved. 2025
+      </div>
+    </footer>
+  </div>
+  <a href="#" id="scrollTopBtn">&#9650;</a>
+  <div id="mobile-alert">
+    <div class="mobile-alert-box">
+      <p class="title">안내</p>
+      <p class="desc">
+        본 페이지는 PC 환경에 최적화되어 있습니다.<br>
+        PC에서 확인해 주시기 바랍니다.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
