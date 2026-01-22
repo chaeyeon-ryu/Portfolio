@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vuddy-버디</title>
+    <link rel="stylesheet" href="./css/creator_page.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="./js/creator_page.js" defer></script>
+</head>
+<body>
+    <div id="wrap">
+        <header>
+            <label for="mobile-menu-toggle" class="mobile-menu-btn" aria-label="메뉴 열기">
+                <span></span><span></span><span></span>
+            </label>
+
+            <div class="mobile-icons">
+                <a href="#">
+                    <img src="./images/search.svg" alt="검색" class="search">
+                </a>
+            </div>
+            
+            <nav class="mobile-side-menu">
+                <ul>
+                    <li>
+                        <a href="#">
+                            <img src="./images/application.svg" alt="크리에이터 신청" class="application">
+                        </a>
+                    </li>
+                    <li class="has-sub">
+                        <a href="#">크리에이터 <span class="arrow">▼</span></a>
+                        <ul class="sub">
+                            <li><a href="virtual.html">버츄얼</a></li>
+                            <li><a href="#">스트리머</a></li>
+                            <li><a href="#">BJ</a></li>
+                            <li><a href="#">유튜버</a></li>
+                            <li><a href="#">틱톡커</a></li>
+                            <li><a href="#">인플루언서</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">웹툰</a></li>
+                    <li><a href="#">일러스트</a></li>
+                    <li><a href="#">보이스</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-bg"></div>
+            <div class="logo">
+                <a href="index.html">
+                    <img src="./images/home.svg" alt="홈로고" class="logo-pc">
+                </a>
+                <a href="index.html">
+                    <img src="./images/logo.svg" alt="모바일 로고" class="logo-mobile">
+                </a>
+            </div>
+            <nav class="gnb">
+                <ul>
+                    <li><a href="#">실시간/랭킹</a>
+                        <ul>
+                            <li><a href="#">굿즈 랭킹</a></li>
+                            <li><a href="#">크리에이터 랭킹</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="virtual.html">크리에이터</a>
+                        <ul>
+                            <li><a href="virtual.html">버츄얼</a></li>
+                            <li><a href="#">스트리머</a></li>
+                            <li><a href="#">BJ</a></li>
+                            <li><a href="#">유튜버</a></li>
+                            <li><a href="#">틱톡커</a></li>
+                            <li><a href="#">인플루언서</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">웹툰</a></li>
+                    <li><a href="#">일러스트</a></li>
+                    <li><a href="#">보이스</a></li>
+                </ul>
+            </nav>
+            <div class="search-area">
+                <ul>
+                    <li><a href="#"><img  class="application-icon" src="./images/application.svg" alt="크리에이터 신청"></a></li>
+                    <li><a href="#"><img src="./images/search.svg" alt="크리에이터 검색"></a></li>
+                    <li><a href="#"><img src="./images/cart.svg" alt="장바구니"></a></li>
+                    <li><a href="#"><img src="./images/notification.svg" alt="알림"></a></li>
+                    <li><a href="mypage.html"><img src="./images/mypage.svg" alt="마이페이지"></a></li>
+            </div>
+            <nav class="mobile-bottom-nav">
+                <a href="index.html">
+                    <img src="./images/home.svg" alt="홈">
+                    <span>홈</span>
+                </a>
+                <a href="#">
+                    <img src="./images/cart.svg" alt="장바구니">
+                    <span>장바구니</span>
+                </a>
+                <a href="#l">
+                    <img src="./images/ranking.svg" alt="실시간/랭킹">
+                    <span>실시간/랭킹</span>
+                </a>
+                <a href="#">
+                    <img src="./images/notification.svg" alt="알림">
+                    <span>알림</span>
+                </a>
+                <a href="#">
+                    <img src="./images/mypage.svg" alt="마이페이지">
+                    <span>마이페이지</span>
+                </a>
+            </nav>
+        </header>
+        <div class="store-info">
+            <div class="store-profile">
+                <img src="./images/creator_profile.png" alt="상점 프로필" class="profile-img">
+            </div>
+            <div class="store-details">
+                <div class="store-header">
+                    <span class="store-name">상점이름</span>
+                    <button class="btn-follow">+팔로우</button>
+                </div>
+                <div class="store-desc">
+                    상점소개 링크
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="sort-menu">
+                <ul class="sort-tabs">
+                    <li class="on" data-list="notice">공지사항</li>
+                    <li data-list="entire">전체</li>
+                    <li data-list="person">실물</li>
+                    <li data-list="digital">디지털</li>
+                    <li data-list="voice">보이스</li>
+                </ul>
+            </div>
+            <div class="list-area">
+                <div class="product-count">총 0개의 상품</div>
+                <div id="notice" class="creator-list on">
+                    <div class="creator-grid">
+                        <div class="notice">
+                            <a href="#" class="notice-card">
+                                <div class="notice-left">
+                                    <img src="./images/creator_profile.png" alt="프로필" class="notice-profile">
+                                    <div class="notice-info">
+                                        <span class="notice-name">크리에이터 이름</span>
+                                        <span class="notice-date">2025-12-09</span>
+                                    </div>
+                                </div>
+                                <div class="notice-content">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                    In eligendi molestiae quibusdam tempora ex nihil autem nobis animi.
+                                </div>
+                            </a>
+                            <a href="#" class="notice-card">
+                                <div class="notice-left">
+                                    <img src="./images/creator_profile.png" alt="프로필" class="notice-profile">
+                                    <div class="notice-info">
+                                        <span class="notice-name">크리에이터 이름</span>
+                                        <span class="notice-date">2025-12-01</span>
+                                    </div>
+                                </div>
+                                <div class="notice-content">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                    In eligendi molestiae quibusdam tempora ex nihil autem nobis animi.
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div id="entire" class="creator-list">
+                    <div class="creator-grid">
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods1.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름
+                                    <span class="new-badge">NEW</span>
+                                </p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods1.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods1.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods1.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods1.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods1.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods1.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods1.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="person" class="creator-list">
+                    <div class="creator-grid">
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods2.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름
+                                    <span class="new-badge">NEW</span>
+                                </p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods2.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods2.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods2.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods2.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods2.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods2.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods2.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="digital" class="creator-list">
+                    <div class="creator-grid">
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods4.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름
+                                    <span class="new-badge">NEW</span>
+                                </p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods4.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods4.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods4.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods4.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods4.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods4.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods4.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div id="voice" class="creator-list">
+                    <div class="creator-grid">
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods3.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름
+                                    <span class="new-badge">NEW</span>
+                                </p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods3.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods3.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods3.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods3.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods3.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods3.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+
+                        <div class="goods-card">
+                            <a href="#">
+                                <div class="cover">
+                                    <img src="./images/goods3.jpg" alt="상품 이미지">
+                                </div>
+                                <p class="goods-name">굿즈 이름</p>                                                       
+                                <p class="price">₩25,000</p> 
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <footer>
+        <div class="footer-container">
+        <div class="footer-top-section">
+            <div class="footer_top">
+                <div class="front">상호</div>
+                <div class="back">라벨스 인크(영업소)</div>
+                <div class="front">대표</div>
+                <div class="back">김기강</div>
+                <div class="front">사업자 주소</div>
+                <div class="back">서울 강남로 테헤란로4길 14 7층</div>
+                <div class="front">사업자 등록 번호</div>
+                <div class="back">573-84-00041</div>
+                <div class="front">개인정보 관리 책임자</div>
+                <div class="back">강미리</div>
+                <div class="front">통신판매업 신고번호</div> 
+                <div class="back">제 2024-서울강남-04089 호</div>
+                <div class="front">대표 번호</div> 
+                <div class="back">02-597-4815</div>
+            </div>
+            <nav class="footer-policy">
+                <a href="#">이용약관</a> |
+                <a href="#">개인정보처리방침</a> |
+                <a href="#">청소년 보호 정책</a> |
+                <a href="#">사업자정보 확인 링크</a>
+            </nav>
+        </div>
+
+        <div class="footer-right">
+            <div class="footer-social">
+                <a href="#" class="footer-btn"><span>1:1 문의</span></a>
+                <a href="#" class="footer-btn"><span>서비스 약관 및 정책</span></a>
+                <a href="#" class="footer-btn"><span>공지사항</span></a>
+                <a href="#" class="footer-btn"><span>Vuddy 유저 헬프 라운지</span></a>
+                <div class="footer-social-img"><a href="#"><img src="./images/twitter.svg" alt="트위터"></a></div>
+            </div>
+        </div>
+        <small class="footer-copy">&copy;LEVVELS Inc. All Rights Reserved</small>
+        </footer>
+        <button id="scrollTopBtn" class="scroll-top">▲</button>
+    </div>
+</body>
+</html>
