@@ -7,6 +7,66 @@
     <link rel="stylesheet" href="./css/main.css">
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="./js/main.js" defer></script>
+    <script>
+        (function () {
+        function dragScroll(el) {
+            let isDown = false;
+            let startX = 0;
+            let scrollLeft = 0;
+            let hasDragged = false;
+            const THRESHOLD = 20; // 이 이상 움직여야 드래그 인정
+
+            el.addEventListener('pointerdown', e => {
+            if (e.button !== 0) return; // 왼쪽 클릭만
+            isDown = true;
+            hasDragged = false;
+            startX = e.clientX;
+            scrollLeft = el.scrollLeft;
+            el.classList.add('dragging');
+            el.setPointerCapture(e.pointerId);
+            });
+
+            el.addEventListener('pointermove', e => {
+            if (!isDown) return;
+
+            const moveX = e.clientX - startX;
+            if (Math.abs(moveX) < THRESHOLD) return;
+
+            hasDragged = true;
+            e.preventDefault();
+            el.scrollLeft = scrollLeft - moveX;
+            });
+
+            el.addEventListener('pointerup', () => {
+            isDown = false;
+            el.classList.remove('dragging');
+            });
+
+            el.addEventListener('pointercancel', () => {
+            isDown = false;
+            el.classList.remove('dragging');
+            });
+
+            // 드래그했을 때만 클릭 차단
+            el.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', e => {
+                if (hasDragged) {
+                e.preventDefault();
+                e.stopPropagation();
+                }
+            });
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            document
+            .querySelectorAll('.quick-menu, .goods-list')
+            .forEach(dragScroll);
+        });
+        })();
+    </script>
+
+
 </head>
 <body>
     <div id="wrap">
