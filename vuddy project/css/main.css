@@ -837,27 +837,26 @@ footer {
     /* 퀵메뉴 */
     .quick-menu {
         overflow-x: auto;
+        overflow-y: hidden;
+        padding: 0 16px;
         -webkit-overflow-scrolling: touch;
-        padding: 0 12px;
     }
 
     .quick-row {
         display: flex;
-        gap: 12px;
         flex-wrap: nowrap;
-        justify-content: flex-start;
-    }
-
-    .quick-row.top {
-        margin-left: 150px;
+        gap: 12px;
+        width: max-content; /* ⭐ 핵심 */
     }
 
     .quick-btn {
-        flex: 0 0 auto !important;
-        width: auto !important;
-        max-width: none !important;
+        flex: 0 0 auto;
         white-space: nowrap;
-        padding: 6px 24px;
+    }
+
+    /* 스크롤바 숨기기 */
+    .quick-menu::-webkit-scrollbar {
+        display: none;
     }
 
     /* 인기 굿즈 */
@@ -1029,6 +1028,26 @@ footer {
         font-size: 14px;
     }
 
+    .quick-menu {
+    white-space: nowrap;      
+    }
+
+    .quick-menu .quick-btn span {
+        white-space: nowrap;    
+        word-break: keep-all;    
+        flex-shrink: 0;         
+    }
+    .quick-btn {
+        width: auto !important; 
+    }
+    .quick-menu .quick-btn {
+        flex-shrink: 0;        
+    }
+
+    .quick-row.top {
+        margin-left: 150px;
+    }
+
     .goods-card {
         flex: 0 0 70%;
         min-width: 70%;
@@ -1036,6 +1055,55 @@ footer {
 
     .goods-card img {
         height: 220px;
+    }
+
+    .popular-goods {
+        overflow-x: hidden;
+    }
+
+    .goods-list {
+        overflow-x: auto;
+        overflow-y: hidden;
+        flex-wrap: nowrap;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .goods-card {
+        flex: 0 0 70%;
+        min-width: 70%;
+    }
+
+    /* 스크롤바 숨기기 */
+    .goods-list::-webkit-scrollbar {
+        display: none;
+    }
+
+    .quick-menu,
+    .goods-list {
+        overflow-x: auto;
+        overflow-y: hidden;
+        -webkit-overflow-scrolling: touch;
+        scroll-behavior: smooth;
+        cursor: grab;
+
+        user-select: none;  
+        -webkit-user-select: none;
+        -ms-user-select: none;
+    }
+
+    .quick-menu.dragging,
+    .goods-list.dragging {
+        cursor: grabbing;
+    }
+
+    .quick-menu::-webkit-scrollbar,
+    .goods-list::-webkit-scrollbar {
+        display: none;
+    }
+
+    .quick-menu img,
+    .goods-list img {
+        pointer-events: none;     
     }
 }
 
